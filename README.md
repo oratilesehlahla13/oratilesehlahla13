@@ -2,32 +2,31 @@
 
 **Technology Entrepreneur | Digital Product Creator**
 
-I'm interested in technology, entrepreneurship and creating digital products that explore practical solutions to everyday needs.
+I'm interested in technology, entrepreneurship and creating digital products that solve practical problems. I develop independent projects, explore new ideas and continuously improve the products I build.
 
-I build and improve independent projects, learning through experimentation, product development and continuous iteration.
+## Featured Projects
 
-## Projects
+### [HustleHub](https://hustlehubapp.co.za)
+A student-focused online marketplace designed to bring customers and sellers together. The platform includes dedicated customer, seller and admin experiences, marketplace discovery and campus-focused features.
 
-### HustleHub
-A platform focused on connecting people with opportunities.  
-_Status: In development_
+**Status:** Live — continuing development.
+
+### [AppForge](https://appforge.sehlahlaapps.workers.dev)
+A browser-based app-building platform. It helps users turn ideas into downloadable app projects, supports Android build workflows, keeps a history of builds and provides project downloads. It also supports generating Expo-based iOS project source from a published website.
+
+**Status:** Live — continuing development.
 
 ### Muse Guard
-An ad-blocking project focused on creating a cleaner browsing experience.  
-_Status: In development_
+A privacy-focused ad and tracker blocking project. Its Chromium browser extension filters advertising and tracking requests, supports optional filter subscriptions and includes additional DNS-protection components for supported devices.
 
-### AppForge
-A project exploring ways to make building applications more accessible.  
-_Status: In development_
-
-> These projects are works in progress. I'm continuously refining their features and direction.
+**Status:** In development.
 
 ## Interests
 
 - Technology and digital innovation
 - Entrepreneurship and product development
 - Artificial intelligence and emerging tools
-- Learning by building and experimenting
+- Learning, experimenting and improving digital products
 
 ---
 
