@@ -1,16 +1,34 @@
-## Hi there 👋
+# Oratile Sehlahla
 
-<!--
-**oratilesehlahla13/oratilesehlahla13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology Entrepreneur | Digital Product Creator**
 
-Here are some ideas to get you started:
+I'm interested in technology, entrepreneurship and creating digital products that explore practical solutions to everyday needs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build and improve independent projects, learning through experimentation, product development and continuous iteration.
+
+## Projects
+
+### HustleHub
+A platform focused on connecting people with opportunities.  
+_Status: In development_
+
+### Muse Guard
+An ad-blocking project focused on creating a cleaner browsing experience.  
+_Status: In development_
+
+### AppForge
+A project exploring ways to make building applications more accessible.  
+_Status: In development_
+
+> These projects are works in progress. I'm continuously refining their features and direction.
+
+## Interests
+
+- Technology and digital innovation
+- Entrepreneurship and product development
+- Artificial intelligence and emerging tools
+- Learning by building and experimenting
+
+---
+
+*Thanks for visiting my profile.*
