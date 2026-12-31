@@ -23,6 +23,7 @@ A privacy-focused ad and tracker blocking project. Its Chromium browser extensio
 
 ## Connect
 
+- [Professional website](https://oratilesehlahla13.github.io/oratilesehlahla13/)
 - [LinkedIn](https://www.linkedin.com/in/oratile-sehlahla-a227493a4)
 - [GitHub](https://github.com/oratilesehlahla13)
 
