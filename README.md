@@ -21,6 +21,11 @@ A privacy-focused ad and tracker blocking project. Its Chromium browser extensio
 
 **Status:** In development.
 
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/oratile-sehlahla-a227493a4)
+- [GitHub](https://github.com/oratilesehlahla13)
+
 ## Interests
 
 - Technology and digital innovation
