@@ -253,3 +253,32 @@ footer nav{gap:22px}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
 }
+
+
+/* Refined name typography */
+header>a,
+.hero h1{
+  font-family:"Space Grotesk",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+header>a{
+  font-size:1.08rem;
+  font-weight:600;
+  letter-spacing:-.045em;
+}
+.hero h1{
+  max-width:1000px;
+  margin:0 0 28px;
+  font-size:clamp(3.6rem,9.2vw,7.25rem);
+  line-height:1.04;
+  letter-spacing:-.065em;
+  font-weight:600;
+  text-wrap:balance;
+}
+@media(max-width:560px){
+  .hero h1{
+    font-size:clamp(3.15rem,14vw,4.65rem);
+    line-height:1.06;
+    letter-spacing:-.06em;
+    margin-bottom:24px;
+  }
+}
