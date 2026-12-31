@@ -11,7 +11,7 @@ A student-focused online marketplace designed to bring customers and sellers tog
 
 **Status:** Live — continuing development.
 
-### [AppForge](https://appforge.sehlahlaapps.workers.dev)
+### [ZipToApp](https://appforge.sehlahlaapps.workers.dev)
 A browser-based app-building platform. It helps users turn ideas into downloadable app projects, supports Android build workflows, keeps a history of builds and provides project downloads. It also supports generating Expo-based iOS project source from a published website.
 
 **Status:** Live — continuing development.
