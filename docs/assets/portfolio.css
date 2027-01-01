@@ -352,3 +352,11 @@ a,button{overflow-wrap:anywhere}
   .links{align-items:stretch;flex-direction:column}
   .links a{width:100%}
 }
+
+/* Official product branding */
+.project h3 a{display:inline-flex;align-items:center;gap:12px}
+.project-logo,.case-logo{display:block;object-fit:contain;flex:none}
+.project-logo{width:48px;height:48px}
+.case-identity{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.case-logo{width:64px;height:64px}
+@media(max-width:560px){.project-logo{width:42px;height:42px}.case-logo{width:56px;height:56px}.case-identity{gap:12px}}
