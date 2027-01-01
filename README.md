@@ -9,17 +9,17 @@ I'm interested in technology, entrepreneurship and creating digital products tha
 ### [HustleHub](https://hustlehubapp.co.za)
 A student-focused online marketplace designed to bring customers and sellers together. The platform includes dedicated customer, seller and admin experiences, marketplace discovery and campus-focused features.
 
-**Status:** Live — continuing development.
+**Status:** Live — continuing development. [HustleHub case study](https://oratilesehlahla13.github.io/oratilesehlahla13/projects/hustlehub/).
 
 ### [ZipToApp](https://ziptoapp.sehlahlaapps.workers.dev) (formerly AppForge)
 A browser-based app-building platform. It helps users turn ideas into downloadable app projects, supports Android build workflows, keeps a history of builds and provides project downloads. It also supports generating Expo-based iOS project source from a published website.
 
-**Status:** Live — continuing development.
+**Status:** Live — continuing development. [ZipToApp case study](https://oratilesehlahla13.github.io/oratilesehlahla13/projects/appforge/).
 
 ### Muse Guard
 A privacy-focused ad and tracker blocking project. Its Chromium browser extension filters advertising and tracking requests, supports optional filter subscriptions and includes additional DNS-protection components for supported devices.
 
-**Status:** In development.
+**Status:** In development. [Muse Guard case study](https://oratilesehlahla13.github.io/oratilesehlahla13/projects/muse-guard/).
 
 ## Connect
 
