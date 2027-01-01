@@ -353,10 +353,16 @@ a,button{overflow-wrap:anywhere}
   .links a{width:100%}
 }
 
-/* Official product branding */
-.project h3 a{display:inline-flex;align-items:center;gap:12px}
+/* Official product branding — aligned logo, title and status */
+.project-top{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px 24px;margin-bottom:12px}
+.project-top h3{min-width:0;margin:0}
+.project h3 .project-title-link{display:flex;align-items:center;gap:12px;width:max-content;max-width:100%;min-width:0}
+.project-title-text{display:block;line-height:1.2;min-width:0}
 .project-logo,.case-logo{display:block;object-fit:contain;flex:none}
-.project-logo{width:48px;height:48px}
+.project-logo{width:48px;height:48px;flex:0 0 48px;vertical-align:middle}
+.project-top>.status{justify-self:end;align-self:center;margin:0}
 .case-identity{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.case-identity .status{margin:0}
 .case-logo{width:64px;height:64px}
-@media(max-width:560px){.project-logo{width:42px;height:42px}.case-logo{width:56px;height:56px}.case-identity{gap:12px}}
+@media(max-width:760px){.project-top{grid-template-columns:1fr;justify-items:start;gap:10px}.project-top>.status{justify-self:start}.case-identity{gap:12px}}
+@media(max-width:560px){.project-logo{width:42px;height:42px;flex-basis:42px}.case-logo{width:56px;height:56px}.project h3 .project-title-link{gap:10px}}
